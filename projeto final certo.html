@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Arena Sport: tênis, camisetas e shorts esportivos em Brasília, com frete grátis acima de R$ 299."><link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>👟</text></svg>"><title>Arena Sport – Tênis, roupas e shorts esportivos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fc;--surface:#fff;--ink:#0b1033;--muted:#4b5275;--blue:#1d2bff;--blue2:#5a67ff;--hot:#ff5a1f;--line:#dfe3f3;--shadow:0 14px 34px rgba(29,43,255,.14);--fs:100%}
+:root[data-theme=dark]{--bg:#070a22;--surface:#111638;--ink:#f1f3ff;--muted:#aab1d8;--blue:#6b78ff;--blue2:#8f99ff;--line:#252b5c;--shadow:0 14px 34px rgba(0,0,0,.5)}
+*{box-sizing:border-box;margin:0}
+html{font-size:var(--fs);scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-top:env(safe-area-inset-top,0);transition:background .3s,color .3s}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;font-style:italic;font-weight:900;line-height:1;letter-spacing:.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--hot);color:#fff;padding:.6rem 1rem;z-index:99}.skip:focus{left:0}
+.wrap{max-width:1180px;margin:auto;padding:0 1.25rem}
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{font:italic 900 1.9rem 'Barlow Condensed',sans-serif;text-decoration:none;margin-right:auto}.logo b{color:var(--hot)}
+nav{display:flex;gap:.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;padding:.45rem .8rem;border-radius:99px;position:relative;transition:.25s}
+nav a:hover{background:var(--blue);color:#fff;transform:translateY(-2px)}
+.tools{display:flex;gap:.4rem;align-items:center}
+.tools button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:99px;padding:.35rem .75rem;font:600 .85rem Barlow;cursor:pointer;transition:.2s}
+.tools button:hover{background:var(--hot);color:#fff;border-color:var(--hot);transform:scale(1.07)}
+.cart{position:relative}.cart span{position:absolute;top:-6px;right:-6px;background:var(--hot);color:#fff;border-radius:99px;font-size:.7rem;min-width:20px;height:20px;display:grid;place-items:center}
+.cart span.pop{animation:pop .4s}@keyframes pop{50%{transform:scale(1.7)}}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#0b1033 0 55%,var(--blue) 55%);color:#fff;clip-path:polygon(0 0,100% 0,100% calc(100% - 50px),0 100%);padding-bottom:70px}
+.slides{position:relative;min-height:470px}
+.slide{position:absolute;inset:0;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:2rem;opacity:0;visibility:hidden;transform:translateX(40px);transition:opacity .6s,transform .6s,visibility .6s}
+.slide.on{opacity:1;visibility:visible;transform:none}
+.slide h1{font-size:clamp(2.6rem,6vw,5rem);text-transform:uppercase}
+.slide p{max-width:46ch;margin:1rem 0 1.6rem;color:#d6dbff;font-size:1.1rem}
+.big{font-size:clamp(8rem,20vw,16rem);text-align:center;filter:drop-shadow(0 25px 30px rgba(0,0,0,.4));animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px) rotate(-5deg)}}
+.btn{display:inline-block;background:var(--hot);color:#fff;font:800 1.05rem 'Barlow Condensed';font-style:italic;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:.85rem 1.8rem;border:0;border-radius:6px;cursor:pointer;transform:skewX(-10deg);box-shadow:0 8px 0 #b73a0a;transition:.2s}
+.btn:hover{transform:skewX(-10deg) translateY(4px);box-shadow:0 4px 0 #b73a0a;background:#ff7440}
+.btn:active{transform:skewX(-10deg) translateY(8px);box-shadow:0 0 0}
+.ctrl{display:flex;gap:.5rem;align-items:center;padding-bottom:1rem}
+.ctrl button{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:.3rem .9rem;cursor:pointer;font:600 .9rem Barlow;transition:.2s}
+.ctrl button:hover{background:#fff;color:var(--blue)}
+.dots{display:flex;gap:6px;margin-left:auto}.dots i{width:28px;height:5px;border-radius:9px;background:rgba(255,255,255,.35);transition:.3s}.dots i.on{background:var(--hot);width:48px}
+/* ticker */
+.ticker{background:var(--hot);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:-30px -10px 0;position:relative;z-index:2}
+.ticker div{display:inline-block;padding:.7rem 0;font:italic 900 1.3rem 'Barlow Condensed';text-transform:uppercase;animation:tick 28s linear infinite}
+.ticker:hover div{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:4.5rem 0}
+.title{font-size:clamp(2.2rem,5vw,3.6rem);text-transform:uppercase;margin-bottom:1.5rem}
+.title::after{content:"";display:block;width:90px;height:7px;background:var(--hot);margin-top:.6rem;transform:skewX(-20deg)}
+/* produtos */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.chip{border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:.4rem 1.1rem;border-radius:99px;font:600 .95rem Barlow;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--blue);transform:translateY(-3px)}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.filters input{margin-left:auto;flex:1;min-width:200px;max-width:320px}
+input,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:.7rem .9rem;transition:.2s}
+input:hover,textarea:hover,select:hover{border-color:var(--blue2)}
+input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 4px color-mix(in srgb,var(--blue) 25%,transparent);outline:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem;perspective:900px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;transform-style:preserve-3d}
+.card:hover{box-shadow:var(--shadow);border-color:var(--blue2)}
+.card .img{height:170px;border-radius:12px;display:grid;place-items:center;font-size:5.5rem;background:linear-gradient(135deg,var(--c1),var(--c2));transition:.35s}
+.card:hover .img{transform:scale(1.04)}.card .img span{transition:.35s}.card:hover .img span{transform:scale(1.25) rotate(-10deg)}
+.tag{position:absolute;top:1.8rem;left:1.8rem;background:var(--hot);color:#fff;font:800 .8rem Barlow;padding:.15rem .6rem;border-radius:99px}
+.card h3{font-size:1.6rem;margin:.9rem 0 .2rem}
+.card .old{text-decoration:line-through;color:var(--muted);font-size:.9rem}
+.price{font:italic 900 1.8rem 'Barlow Condensed';color:var(--blue)}
+.card .btn{width:100%;margin-top:.7rem;text-align:center;padding:.6rem;font-size:.95rem;transform:none;box-shadow:none;border-radius:10px;opacity:.95}
+.card .btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,90,31,.4)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem}
+/* sobre */
+.why{background:var(--ink);color:#fff;clip-path:polygon(0 40px,100% 0,100% 100%,0 100%);padding-top:6rem}
+:root[data-theme=dark] .why{background:#0d1230}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feat div{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:1.5rem;transition:.3s}
+.feat div:hover{background:var(--blue);transform:translateY(-8px) rotate(-1deg);border-color:var(--blue)}
+.feat em{font-size:2.4rem;font-style:normal;display:block;transition:.3s}.feat div:hover em{transform:scale(1.3) rotate(10deg)}
+.feat h3{font-size:1.6rem;margin:.4rem 0}.feat p{color:#cfd4ff}
+/* depoimentos */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+blockquote{background:var(--surface);border-left:6px solid var(--hot);border-radius:6px 16px 16px 6px;padding:1.4rem;box-shadow:0 4px 14px rgba(0,0,0,.06);transition:.3s}
+blockquote:hover{transform:translateY(-6px) rotate(.6deg);box-shadow:var(--shadow)}
+blockquote p{font-size:1.05rem;margin-bottom:.8rem}
+cite{display:flex;gap:.6rem;align-items:center;font-style:normal;font-weight:600;color:var(--muted)}
+cite b{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.note{font-size:.85rem;color:var(--muted);margin-top:1rem}
+/* forms */
+.two{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem;align-items:start}
+form{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.6rem;display:grid;gap:1rem;box-shadow:var(--shadow)}
+label{font-weight:600;display:grid;gap:.3rem}
+.msg{min-height:1.4rem;font-weight:600}.msg.ok{color:#0a8a3c}.msg.err{color:#d12b2b}
+footer{background:#050722;color:#c9ceee;text-align:center;padding:2.5rem 1rem}
+footer a{margin:0 .5rem;transition:.2s}footer a:hover{color:var(--hot)}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0));left:50%;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:.8rem 1.4rem;border-radius:99px;font-weight:600;box-shadow:var(--shadow);transition:.4s;z-index:90}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:820px){.slide{grid-template-columns:1fr;text-align:center;align-content:center}.slide p{margin-inline:auto}.big{order:-1;font-size:7rem}.slides{min-height:560px}.hero{background:linear-gradient(160deg,#0b1033 0 60%,var(--blue) 60%)}.two{grid-template-columns:1fr}.filters input{margin-left:0;max-width:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+[hidden]{display:none!important}
+dialog{border:0;border-radius:20px;padding:0;max-width:440px;width:92%;background:var(--surface);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(5,7,34,.7);backdrop-filter:blur(4px)}
+dialog form{border:0;box-shadow:none;border-radius:0;position:relative}
+dialog h2{font-size:2.1rem;text-transform:uppercase}
+.x{position:absolute;top:.8rem;right:.8rem;border:0;background:var(--line);color:var(--ink);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;transition:.25s}.x:hover{background:var(--hot);color:#fff;transform:rotate(90deg)}
+.lnk{background:none;border:0;color:var(--blue);font:600 .95rem Barlow;cursor:pointer;text-decoration:underline;padding:0;text-align:left}.lnk:hover{color:var(--hot)}
+.chk{display:flex;align-items:center;gap:.5rem;font-weight:500;font-size:.9rem}.chk input{width:auto}
+.str{font-weight:600;color:var(--muted);min-height:1.2rem}
+.demo{background:color-mix(in srgb,var(--hot) 14%,transparent);border:2px dashed var(--hot);border-radius:10px;padding:.7rem;font-size:.9rem}
+.demo b{display:block;font:900 2rem 'Barlow Condensed';letter-spacing:.25em}
+#drawer{position:fixed;top:0;right:0;height:100%;width:min(400px,100%);background:var(--surface);color:var(--ink);z-index:80;transform:translateX(105%);transition:transform .35s;display:flex;flex-direction:column;padding:1.2rem;box-shadow:-20px 0 60px rgba(0,0,0,.35)}
+#drawer.open{transform:none}
+#items{list-style:none;padding:0;flex:1;overflow:auto}
+#items li{display:grid;grid-template-columns:50px 1fr auto;gap:.8rem;align-items:center;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.em{font-size:2rem}.qty{display:flex;gap:.4rem;align-items:center}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;transition:.2s}.qty button:hover{background:var(--hot);color:#fff}
+.meter{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:.4rem 0}.meter i{display:block;height:100%;width:0;background:var(--hot);transition:width .4s}
+.scrim{position:fixed;inset:0;background:rgba(5,7,34,.55);z-index:70;opacity:0;pointer-events:none;transition:.3s}.scrim.on{opacity:1;pointer-events:auto}
+.fav{position:absolute;top:1.6rem;right:1.6rem;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#d12b2b;cursor:pointer;font-size:1.15rem;transition:.25s}.fav:hover{transform:scale(1.25)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.7rem;transition:.2s}details:hover{border-color:var(--blue2)}details[open]{box-shadow:var(--shadow)}summary{font-weight:600;cursor:pointer}details p{margin-top:.6rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;background:var(--surface);border-radius:12px;overflow:hidden;margin-bottom:1.5rem}th,td{padding:.55rem 1rem;border-bottom:1px solid var(--line);text-align:left}th{background:var(--blue);color:#fff}tr:hover td{background:color-mix(in srgb,var(--blue) 12%,transparent)}
+.cookie{position:fixed;left:1rem;bottom:1rem;max-width:560px;background:var(--ink);color:var(--bg);padding:1rem 1.2rem;border-radius:14px;z-index:95;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}.cookie .lnk{color:var(--bg)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header id="topo"><div class="wrap bar">
+<a class="logo" href="#topo">ARENA<b>SPORT</b></a>
+<nav aria-label="Principal"><a href="#produtos">Produtos</a><a href="#sobre">Por que a Arena</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a><a href="#" id="navlogin">Entrar</a></nav>
+<div class="tools"><button id="dn" aria-label="Diminuir letra">A−</button><button id="up" aria-label="Aumentar letra">A+</button><button id="theme" aria-pressed="false">🌙 Modo escuro</button><button class="cart" id="cartbtn" aria-label="Abrir carrinho">🛒<span id="cnt">0</span></button></div>
+</div></header>
+
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="slides" id="slides">
+<div class="slide on"><div><h1>Bora treinar? A gente separa o que você precisa.</h1><p>Tênis, camisetas e shorts para quem corre cedo, treina depois do trabalho ou joga a pelada do fim de semana. Frete grátis acima de R$ 299.</p><a class="btn" href="#produtos" data-f="Tênis">Ver tênis até 30% off</a></div><div class="big" aria-hidden="true">👟</div></div>
+<div class="slide"><div><h1>Treinar confortável não pesa no bolso.</h1><p>Shorts a partir de R$ 59, com tecido que seca rápido e não aperta.</p><a class="btn" href="#produtos" data-f="Shorts">Ver shorts</a></div><div class="big" aria-hidden="true">🩳</div></div>
+<div class="slide"><div><h1>Suou? Sem problema. Dry-fit: leve 3, pague 2.</h1><p>Proteção UV e ventilação nas costas, boa para o sol de Brasília.</p><a class="btn" href="#produtos" data-f="Camisetas">Ver camisetas</a></div><div class="big" aria-hidden="true">👕</div></div>
+</div>
+<div class="ctrl"><button id="prev" aria-label="Slide anterior">‹</button><button id="next" aria-label="Próximo slide">›</button><button id="pause">Pausar</button><div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
+</div></div>
+<div class="ticker" aria-hidden="true"><div>🚚 Frete grátis acima de R$ 299 &nbsp;•&nbsp; 🔁 Troca em 30 dias &nbsp;•&nbsp; ⚡ Entrega em até 3 dias úteis no DF &nbsp;•&nbsp; 🔥 Dry-fit: leve 3, pague 2 &nbsp;•&nbsp; 🚚 Frete grátis acima de R$ 299 &nbsp;•&nbsp; 🔁 Troca em 30 dias &nbsp;•&nbsp; ⚡ Entrega em até 3 dias úteis no DF &nbsp;•&nbsp; 🔥 Dry-fit: leve 3, pague 2 &nbsp;•&nbsp;</div></div>
+
+<section id="produtos"><div class="wrap">
+<h2 class="title">Produtos</h2>
+<div class="filters" role="group" aria-label="Filtrar por categoria"></div>
+<div class="grid" id="grid" aria-live="polite"></div>
+</div></section>
+
+<section id="sobre" class="why"><div class="wrap">
+<h2 class="title">Por que comprar na Arena</h2>
+<div class="feat">
+<div><em>🔁</em><h3>Errou o tamanho? Acontece.</h3><p>Troque em até 30 dias, sem custo e sem burocracia, na loja ou pelo site.</p></div>
+<div><em>📏</em><h3>Dúvida no tamanho? A gente ajuda</h3><p>Tabela em centímetros e dicas de quem já calçou, como “a numeração fecha” ou “pode pedir um maior”.</p></div>
+<div><em>⚡</em><h3>Chega antes do treino</h3><p>Entrega em até 3 dias úteis no Distrito Federal, com aviso por mensagem.</p></div>
+<div><em>♿</em><h3>Feito para todo mundo</h3><p>Letra ajustável, modo escuro, navegação pelo teclado e cores com bom contraste. Esporte é para todos, e o site também.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2 class="title">Quem treina com a gente</h2>
+<div class="quotes">
+<blockquote><p>“Comprei o tênis de corrida na segunda e já estreei no sábado. Serviu de primeira.”</p><cite><b>MC</b>Marina, corre no Parque da Cidade</cite></blockquote>
+<blockquote><p>“Errei o tamanho do short e trocaram sem eu precisar explicar nada. Atendimento nota 10.”</p><cite><b>RT</b>Rafael, treina na academia</cite></blockquote>
+<blockquote><p>“Aumentei a letra e ativei o modo escuro. Finalmente consigo comprar sem forçar a vista.”</p><cite><b>LS</b>Dona Lúcia, caminha toda manhã</cite></blockquote>
+</div>
+<p class="note">Depoimentos fictícios, criados para este projeto acadêmico.</p>
+</div></section>
+
+<section id="faq"><div class="wrap two"><div><h2 class="title">Dúvidas frequentes</h2>
+<details><summary>Como troco um produto?</summary><p>Em até 30 dias, sem custo, na loja ou pelo site.</p></details>
+<details><summary>Qual o prazo de entrega?</summary><p>Até 3 dias úteis no DF. Acima de R$ 299 o frete é grátis.</p></details>
+<details><summary>Esqueci minha senha. E agora?</summary><p>Clique em Entrar e depois em “Esqueci minha senha”. Informe seu e-mail, digite o código de 6 dígitos e crie uma nova senha.</p></details>
+<details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão e boleto (simulação neste projeto).</p></details>
+<details><summary>Como escolho o tamanho?</summary><p>Meça o pé em centímetros e compare com a tabela ao lado.</p></details></div>
+<div><h2 class="title">Tabela de tamanhos</h2><table><thead><tr><th>Tênis (BR)</th><th>Pé (cm)</th></tr></thead><tbody><tr><td>37</td><td>24,0</td></tr><tr><td>38</td><td>24,7</td></tr><tr><td>39</td><td>25,3</td></tr><tr><td>40</td><td>26,0</td></tr><tr><td>41</td><td>26,7</td></tr><tr><td>42</td><td>27,3</td></tr><tr><td>43</td><td>28,0</td></tr></tbody></table>
+<form id="fn" novalidate><label>Receba ofertas por e-mail<input type="email" id="ne" autocomplete="email"></label><button class="btn" type="submit">Quero as ofertas</button><div class="msg" id="nm" role="status"></div></form></div></div></section>
+
+<section id="contato"><div class="wrap two">
+<div><h2 class="title">Fale com a gente</h2><p>Dúvida sobre tamanho, pedido ou troca? Escreva aqui que uma pessoa de verdade responde em até 1 dia útil.</p></div>
+<form id="fc" novalidate><label>Nome<input id="cn" autocomplete="name"></label><label>E-mail<input type="email" id="ce" autocomplete="email"></label><label>Assunto<select id="cs"><option>Pedido</option><option>Troca ou devolução</option><option>Tamanhos</option><option>Outro</option></select></label><label>Mensagem<textarea id="cm" rows="4"></textarea></label><button class="btn" type="submit">Enviar mensagem</button><div class="msg" id="cmsg" role="status"></div></form>
+</div></section>
+</main>
+
+<footer><p><strong>Arena Sport</strong> – projeto acadêmico fictício. Brasília, DF.</p><p><a href="#topo">Voltar ao topo</a> · <a href="#produtos">Produtos</a> · <a href="#contato">Contato</a> · <a href="#" data-legal="Privacidade">Privacidade</a> · <a href="#" data-legal="Termos">Termos de uso</a></p><p>© 2026 Arena Sport. Todos os direitos reservados.</p></footer>
+<dialog id="auth" aria-label="Minha conta">
+<form class="vf" data-v="login" novalidate><button type="button" class="x" data-close aria-label="Fechar">✕</button><h2>Entrar</h2><label>E-mail<input type="email" name="e" autocomplete="email"></label><label>Senha<input type="password" name="p" data-pw  autocomplete="current-password"></label><label class="chk"><input type="checkbox" data-show>Mostrar senha</label><button class="btn">Entrar</button><div class="msg" role="status"></div><button type="button" class="lnk" data-go="forgot">Esqueci minha senha</button><button type="button" class="lnk" data-go="reg">Ainda não tenho conta</button></form>
+<form class="vf" data-v="reg" hidden novalidate><button type="button" class="x" data-close aria-label="Fechar">✕</button><h2>Criar conta</h2><label>Nome<input name="n" autocomplete="name"></label><label>E-mail<input type="email" name="e" autocomplete="email"></label><label>Senha<input type="password" name="p" data-pw data-s autocomplete="new-password"></label><div class="str" aria-live="polite"></div><label>Repita a senha<input type="password" name="p2" data-pw autocomplete="new-password"></label><label class="chk"><input type="checkbox" data-show>Mostrar senhas</label><button class="btn">Criar conta</button><div class="msg" role="status"></div><button type="button" class="lnk" data-go="login">Já tenho conta</button></form>
+<form class="vf" data-v="forgot" hidden novalidate><button type="button" class="x" data-close aria-label="Fechar">✕</button><h2>Recuperar senha</h2><p>Informe o e-mail da sua conta. Vamos gerar um código de 6 dígitos válido por 10 minutos.</p><label>E-mail<input type="email" name="e" autocomplete="email"></label><button class="btn">Enviar código</button><div class="msg" role="status"></div><button type="button" class="lnk" data-go="login">Voltar para entrar</button></form>
+<form class="vf" data-v="reset" hidden novalidate><button type="button" class="x" data-close aria-label="Fechar">✕</button><h2>Nova senha</h2><div class="demo" hidden>Este site é uma demonstração e não envia e-mails. Seu código é:<b></b></div><label>Código de 6 dígitos<input name="c" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label><label>Nova senha<input type="password" name="p" data-pw data-s autocomplete="new-password"></label><div class="str" aria-live="polite"></div><label>Repita a nova senha<input type="password" name="p2" data-pw autocomplete="new-password"></label><label class="chk"><input type="checkbox" data-show>Mostrar senhas</label><button class="btn">Salvar nova senha</button><div class="msg" role="status"></div><button type="button" class="lnk" data-go="forgot">Pedir outro código</button></form>
+</dialog>
+<dialog id="legal"><div style="padding:1.6rem;position:relative"><button class="x" data-close aria-label="Fechar">✕</button><h2 id="lt"></h2><p id="lb" style="margin-top:.8rem"></p></div></dialog>
+<aside id="drawer" aria-label="Carrinho" inert><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:2rem">Seu carrinho</h2><button class="x" style="position:static" id="cx" aria-label="Fechar carrinho">✕</button></div><p id="ship" class="note"></p><div class="meter"><i id="bar"></i></div><ul id="items"></ul><p><b>Total: <span id="tot">R$ 0,00</span></b></p><button class="btn" id="buy">Finalizar compra</button><p id="om" class="msg" role="status"></p></aside><div class="scrim" id="scrim"></div>
+<div class="cookie" id="ck" role="region" aria-label="Aviso de privacidade"><span>Guardamos seu carrinho e sua conta de demonstração no seu navegador.</span><button class="btn" id="ckok">Entendi</button><button class="lnk" data-legal="Privacidade">Privacidade</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const P=[
+["Tênis Corrida Pro","Tênis",249.9,349.9,"👟","#1d2bff","#5a67ff","-30%"],
+["Tênis Urbano Flex","Tênis",199.9,0,"👟","#0b1033","#3a43a8",""],
+["Short Dry Leve","Shorts",59.9,0,"🩳","#ff5a1f","#ffa05c","A partir de"],
+["Short Treino 2 em 1","Shorts",89.9,119.9,"🩳","#00a86b","#5be3b0","-25%"],
+["Camiseta Dry-fit UV","Camisetas",69.9,0,"👕","#7a2cff","#b48aff","Leve 3 pague 2"],
+["Camiseta Regata Run","Camisetas",54.9,0,"👕","#d12b6b","#ff8fb8",""],
+["Meião Antibolha","Acessórios",29.9,0,"🧦","#0a8a9c","#6fe0ee",""],
+["Boné Sun Guard","Acessórios",49.9,0,"🧢","#e0a100","#ffd95c","Novo"]];
+const ls={get:(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let cart=ls.get("as_cart",{}),favs=ls.get("as_favs",[]),users=ls.get("as_users",{}),me=ls.get("as_me",null);
+const hash=async t=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,"0")).join("");
+function add(i){cart[i]=(cart[i]||0)+1;saveCart()}
+function saveCart(){ls.set("as_cart",cart);drawCart()}
+function drawCart(){const ids=Object.keys(cart),tot=ids.reduce((a,k)=>a+P[k][2]*cart[k],0),c=$("#cnt");
+ c.textContent=ids.reduce((a,k)=>a+cart[k],0);c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop");
+ $("#items").innerHTML=ids.length?ids.map(k=>`<li><span class="em" aria-hidden="true">${P[k][4]}</span><div><b>${P[k][0]}</b><div>${money(P[k][2])}</div></div><div class="qty"><button data-q="${k}" data-d="-1" aria-label="Diminuir quantidade">−</button>${cart[k]}<button data-q="${k}" data-d="1" aria-label="Aumentar quantidade">+</button></div></li>`).join(""):'<li style="display:block"><p class="empty">Seu carrinho está vazio. Que tal um tênis novo?</p></li>';
+ $("#tot").textContent=money(tot);const r=299-tot;$("#ship").textContent=r>0?`Faltam ${money(r)} para frete grátis`:"Você ganhou frete grátis! 🎉";$("#bar").style.width=Math.min(100,tot/299*100)+"%"}
+const cats=["Todos",...new Set(P.map(p=>p[1]))];let cat="Todos",n=0;
+const money=v=>"R$ "+v.toFixed(2).replace(".",",");
+function render(){const q=$("#q")?.value.toLowerCase()||"";
+ const l=P.filter(p=>(cat=="Todos"||p[1]==cat)&&p[0].toLowerCase().includes(q));
+ $("#grid").innerHTML=l.length?l.map(p=>{const i=P.indexOf(p);return `<article class="card" style="--c1:${p[5]};--c2:${p[6]}">${p[7]?`<span class="tag">${p[7]}</span>`:""}<button class="fav" data-fav="${i}" aria-pressed="${favs.includes(i)}" aria-label="Favoritar ${p[0]}">${favs.includes(i)?"♥":"♡"}</button><div class="img"><span aria-hidden="true">${p[4]}</span></div><h3>${p[0]}</h3>${p[3]?`<div class="old">${money(p[3])}</div>`:""}<div class="price">${money(p[2])}</div><button class="btn" data-i="${i}" data-n="${p[0]}">Adicionar ao carrinho</button></article>`}).join(""):'<p class="empty">Nenhum produto encontrado. Tente outro nome ou categoria.</p>';
+ $$(".card").forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-6px)`};c.onmouseleave=()=>c.style.transform=""});
+ $$(".card .btn").forEach(b=>b.onclick=()=>{add(b.dataset.i);toast(P[b.dataset.i][0]+" adicionado ao carrinho")});$$(".fav").forEach(b=>b.onclick=()=>{const k=+b.dataset.fav;favs=favs.includes(k)?favs.filter(x=>x!=k):[...favs,k];ls.set("as_favs",favs);b.textContent=favs.includes(k)?"♥":"♡";b.setAttribute("aria-pressed",favs.includes(k))})}
+const f=$(".filters");f.innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c==cat}">${c}</button>`).join("")+'<input id="q" type="search" placeholder="Buscar produto" aria-label="Buscar produto">';
+function setCat(c){cat=c;$$(".chip").forEach(b=>b.setAttribute("aria-pressed",b.textContent==c));render()}
+$$(".chip").forEach(b=>b.onclick=()=>setCat(b.textContent));$("#q").oninput=render;
+$$("[data-f]").forEach(a=>a.addEventListener("click",()=>setCat(a.dataset.f)));render();
+let tt;function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),2200)}
+/* carrossel */
+const S=$$(".slide"),D=$$(".dots i");let i=0,playing=true,tm;
+function go(k){S[i].classList.remove("on");D[i].classList.remove("on");i=(k+S.length)%S.length;S[i].classList.add("on");D[i].classList.add("on")}
+function play(){clearInterval(tm);if(playing)tm=setInterval(()=>go(i+1),5500)}
+$("#next").onclick=()=>{go(i+1);play()};$("#prev").onclick=()=>{go(i-1);play()};
+$("#pause").onclick=e=>{playing=!playing;e.target.textContent=playing?"Pausar":"Continuar";play()};play();
+/* acessibilidade */
+let fs=100;$("#up").onclick=()=>{fs=Math.min(140,fs+10);document.documentElement.style.setProperty("--fs",fs+"%")};$("#dn").onclick=()=>{fs=Math.max(80,fs-10);document.documentElement.style.setProperty("--fs",fs+"%")};
+const root=document.documentElement,tb=$("#theme");
+function theme(d){root.dataset.theme=d?"dark":"light";tb.setAttribute("aria-pressed",d);tb.textContent=d?"☀️ Modo claro":"🌙 Modo escuro"}
+theme(matchMedia("(prefers-color-scheme:dark)").matches);tb.onclick=()=>theme(root.dataset.theme!="dark");
+/* formulários */
+const em=v=>/^\S+@\S+\.\S+$/.test(v);
+function say(id,t,ok){const e=$(id);e.textContent=t;e.className="msg "+(ok?"ok":"err")}
+$("#fc").onsubmit=e=>{e.preventDefault();if(!$("#cn").value.trim())return say("#cmsg","Escreva seu nome.");if(!em($("#ce").value))return say("#cmsg","Digite um e-mail válido, como nome@email.com.");if($("#cm").value.trim().length<5)return say("#cmsg","Escreva sua mensagem.");say("#cmsg","Mensagem enviada! Respondemos em até 1 dia útil.",1);e.target.reset()};
+
+/* conta, recuperação de senha, carrinho */
+const A=$("#auth"),fd=f=>Object.fromEntries(new FormData(f)),say2=(f,t,ok)=>{const m=f.querySelector(".msg");m.textContent=t;m.className="msg "+(ok?"ok":"err")};
+const okpw=v=>v.length>=8&&/[a-zA-Z]/.test(v)&&/\d/.test(v),PWMSG="A senha precisa ter 8 ou mais caracteres, com letras e números.";
+function show(v,note){$$(".vf").forEach(f=>{f.hidden=f.dataset.v!=v});const f=$(`[data-v=${v}]`);f.querySelectorAll(".msg").forEach(m=>{m.textContent="";m.className="msg"});if(note)say2(f,note,1);if(!A.open)A.showModal();f.querySelector("input")?.focus()}
+function nav(){const u=users[me];$("#navlogin").textContent=u?`Sair (${u.n.split(" ")[0]})`:"Entrar"}
+$("#navlogin").onclick=e=>{e.preventDefault();if(users[me]){me=null;ls.set("as_me",null);nav();toast("Você saiu da conta.")}else show("login")};
+document.addEventListener("click",e=>{const t=e.target,g=t.dataset?.go,l=t.dataset?.legal;
+ if(g)show(g);if(t.matches?.("[data-close]"))t.closest("dialog").close();
+ if(t.matches?.("[data-show]"))t.closest("form").querySelectorAll("[data-pw]").forEach(i=>i.type=t.checked?"text":"password");
+ if(l){e.preventDefault();$("#lt").textContent=l;$("#lb").textContent=L[l];$("#legal").showModal()}});
+$$("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target==d)d.close()}));
+const L={Privacidade:"Esta é uma loja fictícia de um projeto acadêmico. Conta, favoritos e carrinho ficam apenas no seu navegador e não são enviados a nenhum servidor. As senhas são guardadas somente como hash. Para apagar tudo, limpe os dados do site no navegador.",Termos:"A Arena Sport é um projeto acadêmico. Produtos, preços e pedidos são simulações: nenhuma compra, pagamento ou entrega acontece de verdade."};
+A.addEventListener("input",e=>{if(e.target.dataset.s!==undefined){const v=e.target.value,n=(v.length>=8)+/[A-Z]/.test(v)+/\d/.test(v)+/[^\w]/.test(v)+(v.length>=12);e.target.closest("form").querySelector(".str").textContent=v?"Força da senha: "+["muito fraca","fraca","razoável","boa","forte","muito forte"][n]:""}});
+$('[data-v=login]').onsubmit=async e=>{e.preventDefault();const f=e.target,d=fd(f),k=d.e.trim().toLowerCase();
+ if(!em(k)||!d.p)return say2(f,"Digite seu e-mail e sua senha.");
+ const u=users[k];if(!u||u.h!==await hash(k+d.p))return say2(f,"E-mail ou senha incorretos. Se esqueceu, use “Esqueci minha senha”.");
+ me=k;ls.set("as_me",me);f.reset();A.close();nav();toast("Bem-vindo(a) de volta, "+u.n.split(" ")[0]+"!")};
+$('[data-v=reg]').onsubmit=async e=>{e.preventDefault();const f=e.target,d=fd(f),k=d.e.trim().toLowerCase();
+ if(d.n.trim().length<2)return say2(f,"Escreva seu nome.");if(!em(k))return say2(f,"Digite um e-mail válido, como nome@email.com.");
+ if(users[k])return say2(f,"Este e-mail já tem conta. Entre ou recupere a senha.");
+ if(!okpw(d.p))return say2(f,PWMSG);if(d.p!=d.p2)return say2(f,"As senhas não são iguais.");
+ users[k]={n:d.n.trim(),h:await hash(k+d.p)};ls.set("as_users",users);me=k;ls.set("as_me",me);f.reset();A.close();nav();toast("Conta criada! Bem-vindo(a), "+users[k].n.split(" ")[0]+".")};
+$('[data-v=forgot]').onsubmit=async e=>{e.preventDefault();const f=e.target,k=fd(f).e.trim().toLowerCase();
+ if(!em(k))return say2(f,"Digite um e-mail válido, como nome@email.com.");
+ let code=null;if(users[k]){code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);ls.set("as_reset",{k,h:await hash(k+code),exp:Date.now()+6e5,t:0})}
+ const r=$('[data-v=reset]');r.dataset.k=k;show("reset");r.querySelector(".demo").hidden=!code;if(code)r.querySelector(".demo b").textContent=code;
+ say2(r,"Se o e-mail estiver cadastrado, o código foi enviado e vale por 10 minutos.",1)};
+$('[data-v=reset]').onsubmit=async e=>{e.preventDefault();const f=e.target,d=fd(f),R=ls.get("as_reset",null);
+ if(!R||R.k!=f.dataset.k||Date.now()>R.exp)return say2(f,"Código inválido ou expirado. Peça um novo código.");
+ if(R.t>=5)return say2(f,"Muitas tentativas. Peça um novo código.");
+ if(!okpw(d.p))return say2(f,PWMSG);if(d.p!=d.p2)return say2(f,"As senhas não são iguais.");
+ if(R.h!==await hash(R.k+d.c.trim())){R.t++;ls.set("as_reset",R);return say2(f,"Código incorreto. Confira os 6 dígitos.")}
+ users[R.k].h=await hash(R.k+d.p);ls.set("as_users",users);ls.set("as_reset",null);f.reset();show("login","Senha alterada! Entre com a nova senha.")};
+function openCart(o){$("#drawer").classList.toggle("open",o);$("#drawer").inert=!o;$("#scrim").classList.toggle("on",o)}
+$("#cartbtn").onclick=()=>openCart(true);$("#cx").onclick=$("#scrim").onclick=()=>openCart(false);
+document.addEventListener("keydown",e=>{if(e.key=="Escape")openCart(false)});
+$("#items").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;const k=b.dataset.q;cart[k]+=+b.dataset.d;if(cart[k]<=0)delete cart[k];saveCart()};
+$("#buy").onclick=()=>{if(!Object.keys(cart).length)return say("#om","Adicione um produto antes de finalizar.");
+ if(!users[me]){openCart(false);return show("login","Entre ou crie uma conta para finalizar a compra.")}
+ const no="AS-"+Math.floor(1000+Math.random()*9000);cart={};saveCart();say("#om",`Pedido ${no} confirmado! (simulação: nenhum pagamento foi feito)`,1)};
+$("#fn").onsubmit=e=>{e.preventDefault();em($("#ne").value.trim())?(say("#nm","Inscrição feita! Você vai receber as ofertas da Arena.",1),e.target.reset()):say("#nm","Digite um e-mail válido, como nome@email.com.")};
+if(ls.get("as_ck",0))$("#ck").hidden=true;$("#ckok").onclick=()=>{ls.set("as_ck",1);$("#ck").hidden=true};
+nav();drawCart();
+</script>
+</body>
+</html>
